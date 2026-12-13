@@ -1,0 +1,17 @@
+# Build output
+bin/
+out/
+*.class
+*.jar
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Local environment
+.env
+
+# OS
+.DS_Store
+Thumbs.db
